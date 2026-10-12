@@ -158,7 +158,7 @@ http://localhost:3000
 ---
 
 ## 🧑‍💻 Author
-**Ayush Anand**  
+**Arjun Agrawal**  
 Built with ❤️ for finance-focused developers
 
 ---
